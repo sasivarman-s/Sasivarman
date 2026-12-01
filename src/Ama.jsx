@@ -159,7 +159,8 @@ function Ama() {
                 <section className="py-2">
                     <div className="max-w-[100%]">
                         <div className="w-[80%] md:w-[60%] mx-auto grid grid-cols-1">
-                            <div className="flex flex-row justify-between">
+                            <hr />
+                            <div className="flex flex-row justify-between p-1">
                                 <div>
                                     <p>© 2026 by Sasivarman. All rights reserved.</p>
                                 </div>

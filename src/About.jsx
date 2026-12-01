@@ -102,7 +102,7 @@ function About() {
                                     I'm Sasivarman S, a second-year Computer Science and Engineering student at Meenakshi Sundararajan Engineering College, Chennai, with a strong interest in frontend development, AI-powered tools, and modern web technologies.
                                     I enjoy turning ideas into functional, responsive, and visually engaging web experiences. Using HTML, CSS, JavaScript, React, and Tailwind CSS, I've built projects including business landing pages, a mark calculator, an ERP simulator, a book catalogue, a tourism website, and a food store website.
                                     I also explore AI-powered development tools like Claude, Google Stitch, and Antigravity to accelerate prototyping, explore design ideas, and streamline my development workflow. I believe in combining AI assistance with hands-on coding, problem-solving, and understanding the solutions I build.
-                                    As a frontend developer ready to pursue internship opportunities, I'm eager to contribute to real-world projects, collaborate with development teams, and continue growing through practical experience. Alongside frontend development, I'm learning Java and expanding my software development knowledge as I work toward becoming a Java Full-Stack Developer.
+                                    As a frontend developer ready to pursue internship opportunities, I'm eager to contribute to real-world projects, collaborate with development teams, and continue growing through practical experience. Alongside frontend development, I'm learning MERN and expanding my software development knowledge as I work toward becoming a Full-Stack Developer.
                                     Beyond coding, I value continuous learning, teamwork, and building solutions that solve practical problems. My academic achievements, including a CGPA of 8.20 in my first semester and 8.97 in my second semester, reflect my commitment to learning and consistent improvement.
                                     I'm always open to meaningful collaborations, exciting project ideas, and opportunities to grow as a developer.
                                 </p>
@@ -114,7 +114,8 @@ function About() {
                 <section className="py-2">
                     <div className="max-w-[100%]">
                         <div className="w-[80%] md:w-[60%] mx-auto grid grid-cols-1">
-                            <div className="flex flex-row justify-between">
+                            <hr />
+                            <div className="flex flex-row justify-between p-1 ">
                                 <div>
                                     <p>© 2026 by Sasivarman. All rights reserved.</p>
                                 </div>
