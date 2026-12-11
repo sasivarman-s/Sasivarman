@@ -431,9 +431,61 @@ function Projects() {
                             </div>
                             <div className=" flex flex-col justify-center items-center space-y-2">
                                 <div className="flex flex-col items-center justify-center gap-2">
+                                    <img src="https://ik.imagekit.io/kzpbayifg/API_img.jpeg" alt="API_image" className="w-[300px] h-[230px]" />
+                                    <p className="w-[300px]">
+                                       Restaurant backend Api using Node,Express and Postgresql Db
+                                    </p>
+                                </div>
+                                <div className="flex flex-row justify-between gap-5 items-center">
+                                    <button className="bg-green-500 text-white rounded-lg p-2">
+                                        <a
+                                            href=" https://restrauntdb.onrender.com/"
+                                            target="_blank"
+                                        >
+                                            Go to Live site (Render.com)
+                                        </a>
+                                    </button>
+                                    <button className="bg-black text-white rounded-lg p-2">
+                                        <a
+                                            href="https://github.com/sasivarman-s/restrauntdb.git"
+                                            target="_blank"
+                                        >
+                                            Go to Github repository
+                                        </a>
+                                    </button>
+                                </div>
+                            </div>
+                            <div className=" flex flex-col justify-center items-center space-y-2">
+                                <div className="flex flex-col items-center justify-center gap-2">
+                                    <img src="https://ik.imagekit.io/kzpbayifg/API_img.jpeg" alt="API_image" className="w-[300px] h-[230px]" />
+                                    <p className="w-[300px]">
+                                       Student records backend Api using Node,Express and Postgresql Db
+                                    </p>
+                                </div>
+                                <div className="flex flex-row justify-between gap-5 items-center">
+                                    <button className="bg-green-500 text-white rounded-lg p-2">
+                                        <a
+                                            href="https://studentdb-6ts4.onrender.com/"
+                                            target="_blank"
+                                        >
+                                            Go to Live site (Render.com)
+                                        </a>
+                                    </button>
+                                    <button className="bg-black text-white rounded-lg p-2">
+                                        <a
+                                            href="https://github.com/sasivarman-s/studentdb.git"
+                                            target="_blank"
+                                        >
+                                            Go to Github repository
+                                        </a>
+                                    </button>
+                                </div>
+                            </div>
+                            <div className=" flex flex-col justify-center items-center space-y-2">
+                                <div className="flex flex-col items-center justify-center gap-2">
                                     <img src={Javaimageblue} alt="Javaimageblue" className="w-[300px] h-[230px]" />
                                     <p className="w-[300px]">
-                                        I'm currently learning Java  for Backend Engineering and also for the development of the web applications.
+                                        I'm currently learning Java  for my Academics 
                                     </p>
                                 </div>
                                 <div className="flex flex-row justify-between gap-5 items-center">
@@ -450,7 +502,7 @@ function Projects() {
                                             href="https://github.com/sasivarman-s/Java_oops.git"
                                             target="_blank"
                                         >
-                                            Go to Java learning Github repository
+                                            Go to Java Github repository
                                         </a>
                                     </button>
                                 </div>
