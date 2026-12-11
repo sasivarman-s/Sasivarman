@@ -95,7 +95,7 @@ function Tools() {
                     <div className="max-w-[100%]">
                         <div className="w-[80%] md:w-[60%] mx-auto grid grid-cols-1">
                             <div>
-                                <h2 className="text-4xl">Tools I can work...</h2>
+                                <h2 className="text-4xl">Technologies I Work With...</h2>
                             </div>
                         </div>
                     </div>
